@@ -1,0 +1,617 @@
+# Rob Run item names from the game's own localization (StreamingAssets\aa\...\localization-string-tables-*): id|English|Russian. Made 2026-11-16 for Exploits > Auto sell.
+action_camera_1_cumulative|Action Camera|Экшн-камера
+afak_1|AFAK|AFAK
+alcohol_1|Black Pirate Bottle|Бутылка Black Pirate
+alcohol_10|Old Pocket Bottle|Бутылка Old Pocket
+alcohol_11|Rosefield Bottle|Бутылка Rosefield
+alcohol_12|Krystal Authority Bottle|Бутылка Krystal Authority
+alcohol_13|Amber Shift Bottle|Бутылка Amber Shift
+alcohol_14|Velvet Dynasty Bottle|Бутылка Velvet Dynasty
+alcohol_15|King’s Reserve Bottle|Бутылка King’s Reserve
+alcohol_2|Happy Forester Bottle|Бутылка Happy Forester
+alcohol_3|Diamond Breeze Bottle|Бутылка Diamond Breeze
+alcohol_4|Krystal Light Bottle|Бутылка Krystal Light
+alcohol_5|Golden Jaguar Bottle|Бутылка Golden Jaguar
+alcohol_6|Eclipse Bottle|Бутылка Eclipse
+alcohol_7|Fine Wine Bottle|Бутылка Fine Wine
+alcohol_8|Severka Bottle|Бутылка Severka
+alcohol_9|Omega Bottle|Бутылка Omega
+alcohol_box_1|Alcohol|Алкоголь
+antique_1|Deity Statue|Статуя божества
+antique_2|Golden Cat Statue|Золотая статуя кошки
+antique_3|Wooden Figure|Деревянная статуэтка
+antique_4|Stone Maiden Statue|Каменная статуя девы
+antique_5|Wooden Totem|Деревянный тотем
+antique_6|Copper Pitcher|Медный кувшин
+antique_set_1|Cheap Antiques|Дешевые древности
+apscalar_m1|AP Scalar Mk1|AP Scalar Mk1
+apscalar_m2|AP Scalar Mk2|AP Scalar Mk2
+apscalar_m3|AP Scalar Mk3|AP Scalar Mk3
+armor_plate_1|Steel Plate|Стальная пластина
+atm|ATM|Банкомат
+auto_flipper_1|Jammer|Джеммер
+ban_reason_abusive|Inappropriate name|Недопустимое имя
+bank_cargo_cashbag|Bank Money Bag|Банковская сумка с деньгами
+banker_npc|Bank Employee|Сотрудник банка
+barter_trader|Lenny|Ленни
+baseball_card_1|Eason McKinley Card|Карточка с Эйсоном Маккинли
+baseball_card_2|Damon Strickland Card|Карточка с Дэймоном Стриклендом
+baseball_card_3|Maxwell Rivers Card|Карточка с Максвеллом Риверсом
+baseball_card_4|Trent Carver Card|Карточка с Трентом Карвером
+baseball_card_5|Bradley Sanderson Card|Карточка с Брэдли Сандерсоном
+baseball_card_6|Harley Wanger Card|Карточка с Харли Вангером
+battle_pass_random_safe_key|Random Safe Key|Случайный ключ от сейфа
+bedside_cabinet|Bedside Table|Тумбочка
+blade_1|Imperial Collectible Knife|Коллекционный нож Imperial
+blade_2|Aeron Collectible Knife|Коллекционный нож Aeron
+blade_3|Streamline Collectible Knife|Коллекционный нож Streamline
+blade_4|Cyber Collectible Knife|Коллекционный нож Cyber
+blade_5|Nightfall Collectible Knife|Коллекционный нож Nightfall
+blade_6|Shade Collectible Knife|Коллекционный нож Shade
+bolt_cutter_1|Bolt Cutter|Болторез
+builder_cargo_charge_workbench_evaporator_slot|Improved Evaporator|Улучшенный испаритель
+builder_cargo_charge_workbench_fan_slot|Fan|Вентилятор
+builder_cargo_charge_workbench_glow_lamp_slot|Grow Lamp|Фитолампа
+builder_cargo_charge_workbench_lab_freezer_slot|Industrial Freezer|Промышленный фризер
+builder_cargo_charge_workbench_refrigerant_slot|Improved Refrigerant|Улучшенный хладагент
+builder_cargo_charge_workbench_slot|Garden Bed|Грядка
+builder_cargo_charge_workbench_water_pump_slot|Water Pump|Водяной насос
+builder_cargo_exchange_workbench_additional_slot|Additional Slots|Дополнительные слоты
+builder_cargo_exchange_workbench_speedup|Label Printer|Печатная машинка
+builder_cargo_production_workbench_converter_slot|Converter|Преобразователь
+builder_cargo_production_workbench_engine_slot|Industrial Engine|Промышленный мотор
+builder_cargo_production_workbench_thermometer_slot|Thermometer|Термометр
+builder_defense_panel|Security System|Система безопасности
+builder_first_aid_cabinet|First Aid Cabinet|Аптечка первой помощи
+builder_special_module_slot|Special Module|Спецмодуль
+buletti_soltempra|Buletti Soltempra|Buletti Soltempra
+burner_1|Camping Stove|Походная горелка
+burner_2|Field Stove|Полевая горелка
+burner_3|High-precision Stove|Высокоточная горелка
+bush_drugs_1|Harvest Bag|Пакет с урожаем
+buy_settelment_dialog_settelment|Settlement<color=#{:palette(Second)}>{0}</color>|Поселение <color=#{:palette(Second)}>{0}</color>
+camera_1|EOS 900 Camera|Камера EOS 900
+camera_2|ISE S770 Camera|Камера ISE S770
+camera_3|CIRCUM 360 Camera|Камера CIRCUM 360
+car_cargo_1|Cargo Rack|Багажный каркас
+car_cargo_2|Reinforced Cargo Rack|Усиленный багажный каркас
+car_device_1|Affordable Dashcam|Бюджетный видеорегистратор
+car_device_2|Dashcam|Видеорегистратор
+car_device_3|Premium Dashcam|Премиальный видеорегистратор
+car_device_4|Cheap Car Stereo|Бюджетная магнитола
+car_device_5|Car Stereo|Магнитола
+car_device_6|Premium Car Stereo|Премиальная магнитола
+car_ecu_1|ECU|ECU
+car_ecu_2|Improved ECU|Улучшенный ECU
+car_ecu_3|High-performance ECU|Высокопроизводительный ECU
+car_engine_cooling_1|Intercooler|Интеркулер
+car_engine_cooling_2|Improved Intercooler|Улучшенный интеркулер
+car_garage_1|Car Garage|Автогараж
+car_garage_2|Large Car Garage|Большой автогараж
+car_inventory_1|Trunk Bags|Багажные сумки
+car_inventory_2|Large Trunk Bags|Увеличенные багажные сумки
+car_inventory_3|Spacious Trunk Bags|Вместительные багажные сумки
+car_parts_parts_1|Royal Motors Emblem|Значок Royal Motors
+car_parts_parts_2|Car Headlight|Автомобильная фара
+car_parts_parts_3|Jack|Домкрат
+car_parts_parts_4|DW-04|DW-04
+car_parts_parts_5|Steering Wheel|Руль
+car_parts_parts_6|Spark Plugs|Автомобильные свечи
+car_parts_parts_7|Car Compressor|Автомобильный компрессор
+car_parts_parts_8|Premium Car Compressor|Премиальный автомобильный компрессор
+car_police_radio_1|Police Radio|Полицейское радио
+car_spare_parts_1|Car Parts|Автомобильные запчасти
+car_steering_rack_1|Steering Rack|Рулевая рейка
+car_steering_rack_2|Reinforced Steering Rack|Усиленная рулевая рейка
+car_suspension_1|Brake Rotor|Тормозной диск
+car_suspension_2|Racing Rotor|Гоночный диск
+car_trinket_1|Hanging Dice|Подвесные кубики
+car_trinket_2|Air Freshener|Ароматизатор
+car_trinket_3|Car Perfume|Автомобильный парфюм
+car_trinket_4|Racer Keychain|Брелок гонщика
+car_trinket_5|Pit Bull Bobblehead|Бобблхед "Питбуль"
+car_trinket_6|Plush Car Charm|Плюшевая игрушка на стекло
+car_turbocharger_1|Turbo Kit|Турбокомплект
+car_turbocharger_2|Improved Turbo Kit|Улучшенный турбокомплект
+cargo_alcohol_grade_1|Contraband Cargo|Контрабандный груз
+cargo_alcohol_grade_2|Premium Cargo|Премиальный груз
+cargo_alcohol_grade_3|Rarity Cargo|Раритетный груз
+cargo_box|Sealed Crate|Запертый ящик
+cargo_bush_growing_1|Growing Bush|Растущий куст
+cargo_bush_mature_1|Mature Bush|Созревший куст
+cargo_carparts|Spare Parts Crate|Ящик с запчастями
+cargo_cashbag|Closed Money Bag|Закрытая сумка с деньгами
+cargo_charge_workbench_garden_bed|Grow Table|Стол для рассады
+cargo_charge_workbench_lab_freezer_1|Industrial Freezer|Промышленный фризер
+cargo_charge_workbench_lab_freezer_2|Industrial Freezer|Промышленный фризер
+cargo_charge_workbench_lab_freezer_3|Industrial Freezer|Промышленный фризер
+cargo_contraband_bag_1|Illegal Electronics|Нелегальная электроника
+cargo_contraband_bag_2|Illegal Alcohol|Нелегальный алкоголь
+cargo_drugbag|Powder Bag|Сумка с пудрой
+cargo_drugbag_1|Pure Powder Bag|Сумка с чистой пудрой
+cargo_drugbag_2|Perfect Powder Bag|Сумка с идеальной пудрой
+cargo_electronics|Electronics Crate|Ящик с электроникой
+cargo_equip|Equipment Crate|Ящик с экипировкой
+cargo_exchange_workbench_1|Contraband Workbench|Верстак для контрабанды
+cargo_exchange_workbench_additional_slot|Tool Box|Ящик с инструментами
+cargo_exchange_workbench_speedup_upgrade_1|Label Printer|Печатная машинка
+cargo_exchange_workbench_upgrade_additional|Cargo Slot|Место под груз
+cargo_exchange_workbench_upgrade_speedup|Repacking speed|Скорость переупаковки
+cargo_hard_crystal_1|Hard Crystals|Твердые кристаллы
+cargo_hard_crystal_2|Hard Crystals|Твердые кристаллы
+cargo_hard_crystal_3|Hard Crystals|Твердые кристаллы
+cargo_jewelry|Jewelry Box|Ящик с украшениями
+cargo_manifest_1_cumulative|Cargo Sheet|Грузовая ведомость
+cargo_medicine|Medications Crate|Ящик с медикаментами
+cargo_minimarket|Alcohol Crate|Ящик с алкоголем
+cargo_open_workbench_1|Cargo Workbench|Верстак для вскрытия грузов
+cargo_open_workbench_circular_saw_1|Cargo Saw|Пила для вскрытия грузов
+cargo_open_workbench_lab_table_1|Lab Table|Лабораторный стол
+cargo_open_workbench_plasma_cutter_1|Plasma Cargo Cutter|Плазменный резак для вскрытия грузов
+cargo_open_workbench_slot_1|Bench Vise|Стационарные тиски
+cargo_open_workbench_toolbox_1|Locksmith Tools|Слесарные инструменты
+cargo_open_workbench_upgrade_additional_slot_stat|Cargo Slot|Место под груз
+cargo_open_workbench_upgrade_speed_up_stat|Cargo opening speed boost|Ускорение вскрытия грузов
+cargo_reagents_2|Quality Reagents|Качественные реагенты
+cargo_safe|Portable Safe|Маленький сейф
+cargo_safe_legendary|Expensive Safe|Дорогой сейф
+cargo_sell|Cargo|Грузы
+cargo_soft_crystal_1|Crystalline Concentrate|Кристаллический концентрат
+cargo_soft_crystal_2|Crystalline Concentrate|Кристаллический концентрат
+cargo_soft_crystal_3|Crystalline Concentrate|Кристаллический концентрат
+cargo_statue|Golden Statue|Золотая статуя
+cargo_suitcase|White Suitcase|Белый чемодан
+cargo_suitcase_2|Blue Suitcase|Синий чемодан
+cargo_suitcase_3|Red Suitcase|Красный чемодан
+cargo_weapon_box_1|Weapon Parts Box|Ящик с оружейными деталями
+cash_1|Cash|Наличные
+cash_loot|Cash Pile|Куча денег
+cb45_m1|CB45 Mk1|CB45 Mk1
+cb45_m2|CB45 Mk2|CB45 Mk2
+cb45_m3|CB45 Mk3|CB45 Mk3
+chat_channel|Channel Name|Название канала
+cigar_1|Lucky Shot Cigarettes|Сигареты Lucky Shot
+cigar_2|Old Huba Cigars|Сигары Old Huba
+cigar_3|KeKe Cigarettes|Сигареты KeKe
+city_barter_trader|Suspicious Door|Подозрительная дверь
+city_npc_bank|Zeepeye|Zeepeye
+city_npc_grand_hotel|Jeenx|Jeenx
+city_npc_museum|Pshero|Pshero
+city_npc_sheriff|Ramesses|Рамзес
+clan_alarm_1|Alarm System|Система охраны
+clan_defend_business|Business <color=#{:palette(Second)}>{0}</color>|Бизнес <color=#{:palette(Second)}>{0}</color>
+collection_reward_cargo|Collection Crate|Ящик с коллекцией
+collection_reward_cargo_2|Collection Crate|Ящик с коллекцией
+collection_reward_cargo_3|Rare Collection Crate|Ящик с редкой коллекцией
+collection_reward_cargo_4|Unique Collection Crate|Ящик с уникальной коллекцией
+collection_table|Collection Table|Стол для коллекций
+collection_upgrade_1|Additional Collection|Дополнительная коллекция
+collection_upgrade_2|Special Collection|Особая коллекция
+collection_upgrade_3|Unique Collection|Уникальная коллекция
+comics_1|HELGRIM Comic Book|Комикс HELGRIM
+comics_2|TADASHI Comic Book|Комикс TADASHI
+comics_3|DIGITAL SOUL Comic Book|Комикс DIGITAL SOUL
+comics_4|KAIRO Comic Book|Комикс KAIRO
+comics_5|MASK Comic Book|Комикс MASK
+condoms_1|Burex Condoms|Презервативы Burex
+condoms_2|Context Condoms|Презервативы Context
+condoms_3|Zipit Condoms|Презервативы Zipit
+condoms_4|LUX Condoms|Презервативы LUX
+condoms_5|Playgirl Condoms|Презервативы Playgirl
+conquest_sector_dialog_sector|District <color=#{:palette(Second)}>{0}</color>|Район <color=#{:palette(Second)}>{0}</color>
+console_1|Key-Ten-Do Console|Консоль Key-Ten-Do
+console_2|X-STATION Console|Консоль X-STATION
+console_3|ZTX Console|Консоль ZTX
+console_4|G-Cube Console|Консоль G-Cube
+console_5|X-STATION VR Console|Консоль X-STATION VR
+consumable_figurine_use|Break|Разбить
+consumable_lottery_ticket_use|Check|Проверить
+consumable_package_use|Open|Вскрыть
+consumable_wallet_use|Search|Обыскать
+cop_salary_box|Confiscated Goods|Конфискат
+cube|Puzzle|Головоломка
+cube_use|Spin|Покрутить
+cumulative_charger_usb_rubber_ducky|Secured Computer|Защищенный компьютер
+cupboard|Cabinet|Шкаф
+cupboard_ambry|Dresser|Шкафчик
+cupboard_kitchen|Cabinet|Шкаф
+cupboard_tool|Tool Cabinet|Шкаф с инструментами
+decoder_1|Decoder|Декодер
+decoder_3|Decoder|Декодер
+default_car|Car|Машина
+default_helicopter|Helicopter|Вертолет
+defense_block|Access|Доступ
+defense_block_decoder_offense_stat|Breaching|Взлом
+defense_block_module_defense_stat|Defense|Защита
+defense_module_1|Electronic Fuse|Электронный предохранитель
+defense_module_2|Electronic Fuse|Электронный предохранитель
+deposit_box_1_cumulative|Deposit Box Keys|Ключи от банковских ячеек
+dildo_1|Exotic Tool|Экзотический инструмент
+door|Door|Дверь
+door_window_target|Window|Окно
+dp9_m1|DP-9 Mk1|DP-9 Mk1
+drill_1|Drill|Бур
+drill_target|Drill|Бур
+drm14_m1|DRM-14 Mk1|DRM-14 Mk1
+drugs_1|Powder|Пудра
+drugs_2|Loose Leaves|Листовое сырье
+drugs_3|Vitamin E|Колёса
+drugs_4|Sugar|Сахар
+drugs_5|Chewing Gum|Жевательные пластинки
+drugs_6|Candy|Леденцы
+drugs_bricket_1|Brick|Брикет
+earrings_1|GUDDI Earrings|Серьги GUDDI
+earrings_2|AMINA Earrings|Серьги AMINA
+earrings_3|SUGI Earrings|Серьги SUGI
+earrings_4|MAFFI Earrings|Серьги MAFFI
+earrings_5|CHIPARDI Earrings|Серьги CHIPARDI
+earrings_6|MEKASSI Earrings|Серьги MEKASSI
+egg_faberge_1|BIG EGG #53|BIG EGG #53
+electronics_box_1|Electronics|Электроника
+equip_carbine_1|Carabiner Set|Набор карабинов
+equip_carbine_2|Steel Carabiner|Стальной карабин
+equip_carbine_3|Reinforced Carabiner|Усиленный карабин
+equip_carbine_4|Tactical Carabiner|Тактический карабин
+equipment_1|Laser Rangefinder|Лазерный дальномер
+equipment_10|Premium Multitool|Премиальный мультитул
+equipment_11|Collectible Multitool|Коллекционный мультитул
+equipment_12|Portable EW System|Переносной РЭБ
+equipment_2|Binoculars|Бинокль
+equipment_3|Thermal Imager|Тепловизор
+equipment_4|Field Ration|Индивидуальный сухой паек
+equipment_5|Powerful Flashlight|Мощный фонарик
+equipment_6|K9 Body Armor|Бронежилет для собаки
+equipment_7|Modern Tactical Binoculars|Современный тактический бинокль
+equipment_8|Tactical Binoculars|Тактический бинокль
+equipment_9|Tactical Multitool|Тактический мультитул
+evict_plot_1|Eviction Right|Право на выселение
+fan_1|Fan|Вентилятор
+fan_2|Fan|Вентилятор
+fan_3|Fan|Вентилятор
+fighter_rank|Fighter|Боец
+figurine|Fragile Figurine|Хрупкая статуэтка
+first_aid_cabinet_1|First Aid Cabinet|Аптечка первой помощи
+flash_grenade_1|Flash Grenade|Светошумовая граната
+fluffy_cuffs_1|Fluffy Handcuffs|Меховые наручники
+frag_grenade_1|Frag Grenade|Осколочная граната
+fukurou_tensa|Fukurou Tensa|Fukurou Tensa
+garbage_1|Trash|Мусор
+garbage_2|Broken Camera|Сломанная камера
+garbage_3|Broken Laptop|Сломанный ноутбук
+garbage_4|Broken Toaster|Сломанный тостер
+gas_grenade_1|Gas Grenade|Газовая граната
+gemstone_1|Diamond in Case|Бриллиант в кейсе
+gemstone_2|Topaz in Case|Топаз в кейсе
+gemstone_3|Ruby in Case|Рубин в кейсе
+gemstone_4|Emerald in Case|Изумруд в кейсе
+gemstone_5|Amethyst in Case|Аметист в кейсе
+glass_cutter_1|Glass Cutter|Стеклорез
+gold_bar_1|Gold Bar|Золотой слиток
+graphics_card_1|HD X900 Graphics Card|Видеокарта HD X900
+graphics_card_2|RG 7700 Graphics Card|Видеокарта RG 7700
+grenade_launcher_shell_1|Grenade Launcher Shell|Снаряд для гранатомета
+gun_grease_1|Gun Grease|Оружейная смазка
+gun_grease_2|Professional Gun Grease|Профессиональная оружейная смазка
+gun_grease_3|Synthetic Gun Grease|Синтетическая оружейная смазка
+gunpowder_1|Basic Gunpowder Kit|Базовый пороховой набор
+gunpowder_2|Standard Gunpowder Kit|Стандартный пороховой набор
+gunpowder_3|Refined Gunpowder Kit|Очищенный пороховой набор
+hairdryer_1|SuperDryer Hairdryer|Фен SuperDryer
+harris500_m1|Harris 500 Mk1|Harris 500 Mk1
+harris500_m2|Harris 500 Mk2|Harris 500 Mk2
+harris500_m3|Harris 500 Mk3|Harris 500 Mk3
+headphones_1|AIRHEADS Headphones|Наушники AIRHEADS
+headphones_2|MS MIC Headphones|Наушники MS MIC
+headphones_3|DS MAX Headphones|Наушники DS MAX
+headphones_4|OMEGA Headphones|Наушники OMEGA
+headphones_5|Beat Head Headphones|Наушники Beat Head
+helicopter_garage_1|Helipad|Вертолетная площадка
+home_1|Trailer|Трейлер
+home_2|Small House|Небольшой дом
+home_3|Mansion|Особняк
+idcard_key_1|ID Card|ID-карта
+infinite_reward_1|Infinite Reward|Бесконечная награда
+injector_1|Injector|Инъектор
+item_cargo_production_workbench_1|Chemical Reactor|Химический реактор
+item_cargo_production_workbench_2|Chemical Reactor|Химический реактор
+item_cargo_production_workbench_3|Chemical Reactor|Химический реактор
+item_cargo_production_workbench_upgrade_converter_1|Chemical Converter|Химический преобразователь
+item_cargo_production_workbench_upgrade_engine_1|Industrial Engine|Промышленный мотор
+item_cargo_production_workbench_upgrade_thermometer_1|Industrial Thermometer|Промышленный термометр
+jewelry_pouch_1|Costume Jewelry|Бижутерия
+journal_1|VERSIA Magazine|Журнал VERSIA
+journal_2|AURORA MODE Magazine|Журнал AURORA MODE
+journal_3|MONOLITH Magazine|Журнал MONOLITH
+journal_4|VELVET RIOT Magazine|Журнал VELVET RIOT
+journal_5|OPALINE Magazine|Журнал OPALINE
+jp7_m1|JP-7 Mk1|JP-7 Mk1
+jp7_m2|JP-7 Mk2|JP-7 Mk2
+jp7_m3|JP-7 Mk3|JP-7 Mk3
+kl545_m1|KL-545 Mk1|KL-545 Mk1
+kl545_m2|KL-545 Mk2|KL-545 Mk2
+kl545_m3|KL-545 Mk3|KL-545 Mk3
+lab_crystal_1|Crystalline Powder|Кристаллический порошок
+lab_crystal_2|Crystalline Powder|Кристаллический порошок
+lab_crystal_3|Crystalline Powder|Кристаллический порошок
+lab_flask_1_cumulative|Lab Flask Set|Набор лабораторных колб
+lab_quality_1|Reactor Engine|Двигатель реактора
+lab_quality_2|Industrial Thermometer|Промышленный термометр
+lab_quality_3|Chemical Converter|Химический преобразователь
+lab_slot_1|Laboratory Scales|Химические весы
+lab_speed_1|Improved Evaporator|Улучшенный испаритель
+lab_speed_2|Quality Refrigerant|Качественный хладагент
+land_ownership|Land ownership|Владение землей
+laptop|Black Market|Черный рынок
+laptop_1|AIR-P Laptop|Ноутбук AIR-P
+laptop_2|UTAB Laptop|Ноутбук UTAB
+laptop_3|HUBRID Laptop|Ноутбук HUBRID
+laptop_4|PD STATION Laptop|Ноутбук PD STATION
+laptop_5|MSR PRO Laptop|Ноутбук MSR PRO
+laptop_6|SUS VILO Laptop|Ноутбук SUS VILO
+lbr44_m1|LBR-44 Mk1|LBR-44 Mk1
+leader_rank|Leader|Лидер
+lighter_1|Snap-Snap Lighter|Зажигалка Snap-Snap
+lighter_2|Lerrou Lighter|Зажигалка Lerrou
+lighter_3|RedOlive Lighter|Зажигалка RedOlive
+lighter_4|Clipper Lighter|Зажигалка Clipper
+lighter_5|SkyDragon Lighter|Зажигалка SkyDragon
+location_alarm_1|Alarm System|Система охраны
+lockpick_1|Lockpick|Отмычка
+longhorn_titan|Longhorn Titan|Longhorn Titan
+longhorn_van|Longhorn Van|Longhorn Van
+longhorn_wild|Longhorn Wild|Longhorn Wild
+lottery_ticket|Lottery Ticket|Лотерейный билет
+m249_m2|LM 249 Mk2|LM 249 Mk2
+mail_coins_tooltip|Credits|Безналичные
+mail_crypto_tooltip|B-Coin|B-Coin
+mail_skin_tooltip|{0} Skin|Скин {0}
+make_poop_action|Take a Dump|Наложить кучу
+mc10_m1|MC-10 Mk1|MC-10 Mk1
+mc10_m2|MC-10 Mk2|MC-10 Mk2
+mc10_m3|MC-10 Mk3|MC-10 Mk3
+meth_lab_1|Chemical Laboratory|Химическая лаборатория
+mini_drill_1|Mini Drill|Мини-бур
+money_workbench|Laundering Desk|Стол для отмывки
+money_workbench_speedup_1|Banknote Counter|Счетчик банкнот
+mp_ammo_1|SMG Ammo|Патроны для ПП
+narco_farm_1|Grow Room|Плантация
+necklace_1|ALON GIA Necklace|Ожерелье ALON GIA
+necklace_2|GUDDI Necklace|Ожерелье GUDDI
+necklace_3|MAFFI Necklace|Ожерелье MAFFI
+necklace_4|REFIER Necklace|Ожерелье REFIER
+necklace_5|CHIPARDI Necklace|Ожерелье CHIPARDI
+necklace_6|PENARAI Necklace|Ожерелье PENARAI
+nitro_car_upgrade|Nitro System|Система нитро
+office_cabinet|Office Cabinet|Тумба
+officer_rank|Officer|Офицер
+ordr12_m1|ORDR-12 Mk1|ORDR-12 Mk1
+ordr12_m2|ORDR-12 Mk2|ORDR-12 Mk2
+ordr12_m3|ORDR-12 Mk3|ORDR-12 Mk3
+owner|Owner: {0}|Владелец: {0}
+package|Parcel|Пакет с посылкой
+painkiller_1|Painkillers|Обезболивающие
+pdw90_m1|PDW90 Mk1|PDW90 Mk1
+pdw90_m2|PDW90 Mk2|PDW90 Mk2
+pdw90_m3|PDW90 Mk3|PDW90 Mk3
+perfume_1|INFINITY Perfume|Парфюм INFINITY
+perfume_2|FLERS Perfume|Парфюм FLERS
+perfume_3|TRIO Perfume|Парфюм TRIO
+perfume_4|LACROCAS Perfume|Парфюм LACROCAS
+perfume_5|DUCHEE Perfume|Парфюм DUCHEE
+personal_alarm_1|Alarm System|Система охраны
+pharma_pack_1|Medications|Медикаменты
+pharma_tools_1|Thermometer|Градусник
+pharma_tools_2|Microscope|Микроскоп
+pharma_tools_3|Glucometer|Глюкометр
+pharma_tools_4|Blood Pressure Monitor|Тонометр
+pharma_tools_5|Dental Loupes|Бинокуляры
+pharma_tools_6|Ophthalmoscope|Офтальмоскоп
+phone_1|G-FLOW Smartphone|Смартфон G-FLOW
+phone_2|D-MAX Smartphone|Смартфон D-MAX
+phone_3|P-Verse Smartphone|Смартфон P-Verse
+phone_4|Flip Ring Smartphone|Смартфон Flip Ring
+phone_5|Tuver Phone|Телефон Tuver
+picture_tube_1|Painting|Картина
+pistol_ammo_1|Pistol Ammo|Патроны для пистолета
+planning_board|Planning Board|Доска планирования
+plot_sale_1|Land Plot Title|Документ на участок
+plot_sale_2|Land Plot Title|Документ на участок
+plot_sale_3|Land Plot Title|Документ на участок
+poker_cards_1|Poker Powerplay Deck|Колода карт Poker Powerplay
+poker_cards_2|Mystic Card Chronicles Deck|Колода карт Mystic Card Chronicles
+poker_cards_3|Ace's Dominion Deck|Колода карт Ace's Dominion
+poker_cards_4|Bad Habit Deck|Колода карт Bad Habit
+poker_cards_5|Joker's Choice Deck|Колода карт Joker's Choice
+poker_chips_1|Chips|Фишки
+police_car|Longhorn Guard|Longhorn Guard
+police_car_outrider|Longhorn Outrider|Longhorn Outrider
+police_car_wild|Longhorn Wild Guard|Longhorn Wild Guard
+police_evidence_1|Evidence|Улики
+police_radio_1|Police Radio|Полицейская рация
+prison_accusation_amount|Total seized assets|Общая сумма конфискованных средств
+prison_accusation_bank_account|- Bank Account|- Банковский счет
+prison_accusation_contraband|Smuggling|Контрабанда
+prison_accusation_dialog_accused|{0}|{0}
+prison_accusation_dialog_crime_zone|{0}|{0}
+prison_accusation_possessions|- Possessions|- Имущество
+prison_accusation_real_estate|- Properties|- Недвижимость
+prison_accusation_transport|- Vehicles|- Транспорт
+prison_escape_point|Exit|Выход
+rack_lever|Lever|Рычаг
+rc556_m1|RC 5.56 Mk1|RC 5.56 Mk1
+rc556_m2|RC 5.56 Mk2|RC 5.56 Mk2
+rc556_m3|RC 5.56 Mk3|RC 5.56 Mk3
+reagent_cargo|Reagent Canisters|Канистры с реагентами
+realm_conquest_sector_dialog_sector|Do you want to control district <color=#{:palette(Second)}>{0}</color>?|Хотите контролировать район <color=#{:palette(Second)}>{0}</color>?
+recruit_rank|Recruit|Новобранец
+remove_poop_action|Clean Table|Отмыть стол
+rent_dialog|Plot Owner|Владелец участка
+rent_land_plot_dialog_plot|Plot <color=#{:palette(Second)}>{0}</color>|Участок <color=#{:palette(Second)}>{0}</color>
+rent_object_target_action|Rent Vehicle|Арендовать транспорт
+report_reason_abusive|abusive name|оскорбительное имя
+revive_item|Lucky Coupon|Счастливый купон
+rifle_ammo_1|Assault Rifle Ammo|Патроны для штурмовой винтовки
+ring_1|ALON GIA Ring|Кольцо ALON GIA
+ring_2|AMINA Ring|Кольцо AMINA
+ring_3|GUDDI Ring|Кольцо GUDDI
+ring_4|SUGI Ring|Кольцо SUGI
+ring_5|MAFFI Ring|Кольцо MAFFI
+ring_6|PRIDE Ring|Кольцо PRIDE
+ring_7|WISH Ring|Кольцо WISH
+romanov_r8|Romanov R8|Romanov R8
+room_key_1|Room Key|Ключ от комнаты
+roulette|Roulette|Рулетка
+royal_e|Royal E|Royal E
+royal_j|Royal J|Royal J
+safe|Safe|Сейф
+safe_bank_deposit_box|Deposit Box|Банковская ячейка
+safe_close_panel_target|Control Panel|Панель управления
+safe_door_target|Vault|Хранилище
+safe_key_1|Safe Key|Ключ от сейфа
+settlement_name_report_reason_abusive|Inappropriate name|Недопустимое название
+settlement_npc_crime|Seller|Продавец
+settlement_sale_1|Settlement Title|Документ на поселение
+shelving_1|Small Rack|Малый стеллаж
+shelving_2|Medium Rack|Средний стеллаж
+shelving_3|Large Rack|Большой стеллаж
+shelving_4|Small Security Cabinet|Малый стеллаж-клетка
+shelving_5|Medium Security Cabinet|Средний стеллаж-клетка
+shelving_6|Large Security Cabinet|Большой стеллаж-клетка
+shotgun_ammo_1|Shotgun Ammo|Патроны для дробовика
+skill_cargo_exchange_workbench_0|Contraband Workbench|Верстак для контрабанды
+skill_cargo_open_workbench_0|Cargo Workbench|Верстак для вскрытия грузов
+skin_center_sample_offer|buletti thunder x bundle|комплект buletti thunder x
+smoke_grenade_1|Smoke Grenade|Дымовая граната
+srreaper_m1|SR Reaper Mk1|SR Reaper Mk1
+srreaper_m2|SR Reaper Mk2|SR Reaper Mk2
+srreaper_m3|SR Reaper Mk3|SR Reaper Mk3
+starh_m1|STAR-H Mk1|STAR-H Mk1
+starh_m2|STAR-H Mk2|STAR-H Mk2
+starh_m3|STAR-H Mk3|STAR-H Mk3
+start_game_personal_dossier|Name:|Имя:
+start_game_phrase_officer|Officer:|Офицер:
+stat_armor_restore|Armor Recovery|Восстановление брони
+storage_1|Small Safe|Малый сейф
+storage_2|Medium Safe|Средний сейф
+storage_3|Large Safe|Большой сейф
+storage_4|Small Nightstand|Малая тумба
+storage_5|Medium Nightstand|Средняя тумба
+storage_6|Large Nightstand|Большая тумба
+storage_building_1|Warehouse|Склад
+storage_lockpick_1|Master Key|Мастер-ключ
+strip_dancer_target|Dancer|Танцовщица
+suicide_side_menu|Respawn at Home Location|Возродиться в домашней локации
+surrender_side_menu|Surrender to Feds|Сдаться федералам
+switch_distant_use_object_target_action|Press|Нажать
+table_cargo_production_workbench_1|Chemical Reactor|Химический реактор
+table_cargo_production_workbench_2|Chemical Reactor|Химический реактор
+table_cargo_production_workbench_3|Chemical Reactor|Химический реактор
+tablet_1_cumulative|Code Tablet|Кодовый планшет
+tag12_m1|TAG-12K Mk1|TAG-12K Mk1
+target_action_close_window_blinds_on_doors_hint|Close Blinds|Закрыть жалюзи
+target_action_open_window_blinds_on_doors_hint|Open Blinds|Открыть жалюзи
+tattoo_set_0|Trust No One|Trust No One
+tattoo_set_0_grade_1|Path|Путь
+tattoo_set_0_grade_10|Trust|Доверие
+tattoo_set_0_grade_11|Heart|Сердце
+tattoo_set_0_grade_12|Risk|Риск
+tattoo_set_0_grade_13|Chance|Шанс
+tattoo_set_0_grade_14|Defiance|Вопреки
+tattoo_set_0_grade_15|Smile|Улыбка
+tattoo_set_0_grade_16|Bandit|Налетчик
+tattoo_set_0_grade_17|Vine|Лоза
+tattoo_set_0_grade_18|Death|Смерть
+tattoo_set_0_grade_19|Crown|Корона
+tattoo_set_0_grade_2|Fearlessness|Бесстрашие
+tattoo_set_0_grade_20|O.G.|O.G.
+tattoo_set_0_grade_21|Diamond|Бриллиант
+tattoo_set_0_grade_23|Freedom|Свобода
+tattoo_set_0_grade_24|Life Is A Game|Жизнь - игра
+tattoo_set_0_grade_25|Power|Власть
+tattoo_set_0_grade_26|Revolvers|Револьверы
+tattoo_set_0_grade_27|Prayer|Молитва
+tattoo_set_0_grade_3|Joy|Радость
+tattoo_set_0_grade_4|Criminality|Криминал
+tattoo_set_0_grade_5|Eagle|Орел
+tattoo_set_0_grade_7|Sorrow|Печаль
+tattoo_set_0_grade_8|Flame|Пламя
+tattoo_set_0_grade_9|Eagle|Орел
+tattoo_unlock|Tattoo Artist|Кольщик
+tattoo_unlock_point|Tattoo Artist|Кольщик
+toaster_1|Goodhouse Toaster|Тостер Goodhouse
+toy_1|CollectiToy #1 Figure|Игрушка CollectiToy #1
+toy_2|CollectiToy #2 Figure|Игрушка CollectiToy #2
+toy_3|CollectiToy #3 Figure|Игрушка CollectiToy #3
+toy_4|CollectiToy #4 Figure|Игрушка CollectiToy #4
+toy_5|CollectiToy x TA|CollectiToy x TA
+undercarriage|Underbody|Днище
+usb_1_cumulative|USB Hacking Tool|USB-взломщик
+uv_lamp_1|UV Lamp|Ультрафиолетовая лампа
+uv_lamp_2|UV Lamp|Ультрафиолетовая лампа
+uv_lamp_3|UV Lamp|Ультрафиолетовая лампа
+valuable_cargo_1|Valuable Cargo|Ценный груз
+vehicle_lockpick_1|Trunk Lockpick|Багажная отмычка
+vehicle_loot|Roof Box|Контейнер
+vendor_card|A Black Market legend. Can bribe anyone and arrange the delivery of any product.|Легенда черного рынка. Способен подкупить кого угодно и наладить поставки любого товара.
+vendor_tree_dialog|Shipments|Поставки
+vendor_tree_unknown_item|Unknown Item|Неизвестный товар
+vest1_m1|Light Body Armor|Легкий бронежилет
+vest1_m2|Light MK2 Body Armor|Легкий бронежилет МК2
+vest2_m1|Medium Body Armor|Средний бронежилет
+vest2_m2|Medium MK2 Body Armor|Средний бронежилет МК2
+vest2_m3|Medium MK3 Body Armor|Средний бронежилет МК3
+vest3_m1|Assault Body Armor|Штурмовой бронежилет
+vest3_m2|Heavy MK2 Body Armor|Тяжелый бронежилет МК2
+vest3_m3|Heavy MK3 Body Armor|Тяжелый бронежилет МК3
+vest4_m1|Heavy Body Armor|Тяжелый бронежилет
+vest4_m2|Assault MK2 Body Armor|Штурмовой бронежилет МК2
+vest4_m3|Assault MK3 Body Armor|Штурмовой бронежилет МК3
+vest5_m1|Bastion Body Armor|Бронежилет "Бастион"
+vial_1|Vial With Supplements|Флакон с витаминами
+vial_2|Vial With Liquid|Флакон с жидкостью
+vial_3|Vial With Vaccine|Флакон с вакциной
+vial_4|Vial With Rare Medicine|Флакон с редким лекарством
+vial_5|Cosmetic Ampule|Косметическая ампула
+vial_6|Medicinal Ampule|Лекарственная ампула
+vial_7|Vial With Illegal Drug|Флакон с запрещенным лекарством
+vinyl_1|Platinum Disc|Платиновый диск
+vinyl_2|Golden Disc|Золотой диск
+vip_key_1|Keycard|Ключ-карта
+vulture_m1|Vulture 50 Mk1|Vulture 50 Mk1
+vulture_m2|Vulture 50 Mk2|Vulture 50 Mk2
+wall_1|Farm Fence|Фермерский забор
+wall_2|Mesh Fence|Сетчатый забор
+wall_3|Metal Fence|Металлический забор
+wall_4|Concrete Fence|Бетонный забор
+wallet|Lost Wallet|Утерянный кошелек
+watch_1|PEGIUET Watch|Часы PEGIUET
+watch_2|CONSTERAN Watch|Часы CONSTERAN
+watch_3|PARDIN Watch|Часы PARDIN
+watch_4|NURDAN Watch|Часы NURDAN
+watch_5|POLEX Watch|Часы POLEX
+watch_6|PENARAI Watch|Часы PENARAI
+watchtower_1|Car Lift|Автоподъемник
+water_pump_1|Water Pump|Водяной насос
+water_pump_2|Water Pump|Водяной насос
+water_pump_3|Water Pump|Водяной насос
+weapon_cleaning_1|Gun Cleaning Kit|Набор для чистки оружия
+weapon_cleaning_2|Professional Gun Cleaning Kit|Профессиональный набор для чистки оружия
+weapon_cleaning_3|Tactical Gun Cleaning Kit|Тактический набор для чистки оружия
+weapon_dp9_mk2|DP-9 Mk2|DP-9 Mk2
+weapon_drm14_mk2|DRM-14 Mk2|DRM-14 Mk2
+weapon_drm14_mk3|DRM-14 Mk3|DRM-14 Mk3
+weapon_lbr44_mk2|LBR-44 Mk2|LBR-44 Mk2
+weapon_tag12_mk2|TAG-12K Mk2|TAG-12K Mk2
+weapon_tag12_mk3|TAG-12K Mk3|TAG-12K Mk3
+weapon_trinket_1|Tactical Flashlight|Тактический фонарик
+weapon_trinket_2|Ballistic Chronograph|Баллистический хронограф
+weapon_trinket_3|Drone Controller|Пульт управления дроном
+weapon_trinket_4|Gyroscope|Гироскоп
+weapon_trinket_5|Modern Compass|Современный компас
+weapon_trinket_6|Tactical Sensor|Тактический сенсор
+weapon_trinket_8|Chronograph|Хронограф
+weapon_trinket_9|Ballistics Computer|Оружейный микрокомпьютер
+weaponparts_box_1|Weapon Parts|Детали для оружия
+window_blinds_target|Blinds|Жалюзи
+workshop_building_1|Workshop|Мастерская
+yacht_key_1|Yacht Key|Ключи от яхты
